@@ -1,0 +1,22 @@
+{
+  "298k": {
+    "repository": "https://huggingface.co/VoidShine/mortal-298k",
+    "revision": "dbbea7e3d34f99ec43fc4834ab7f2aaaed70b6ee",
+    "original_file": "mortal_298k.pth",
+    "original_sha256": "bfb3a6c072aa0bfd4171a9cdc77cb6c02ae42cde920843f9e5784394f23447d8",
+    "inference": {
+      "file": "mortal_298k_inference.pth",
+      "sha256": "40d5550945718f3bded2720f91f991a240ee674e7f9ccd7941bdcf3bf71dda90"
+    }
+  },
+  "582500": {
+    "repository": "https://huggingface.co/Yuchen1457/mortal-582500",
+    "revision": "7386c9f5c751a3ea75efea99737cef5a5ef950f1",
+    "original_file": "mortal_582500.pth",
+    "original_sha256": "738e0d6e3c0ce9671629554ad39abd147d2ffbac676e80b194c83f2acc0fea20",
+    "inference": {
+      "file": "mortal_582500_inference.pth",
+      "sha256": "10ccf58c11e995126b342ecdbd4f50aa89d558f6c607d281604fde5c172e80f2"
+    }
+  }
+}
