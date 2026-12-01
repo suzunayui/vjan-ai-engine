@@ -1,0 +1,21 @@
+[package]
+name = "mortal-engine"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-or-later"
+description = "Mortal's inference service without Python: libriichi for the game state, ONNX Runtime for the network."
+publish = false
+
+# A workspace of its own: it is not a member of vendor/Mortal's.
+[workspace]
+
+[dependencies]
+libriichi = { path = "../build/libriichi-nopy" }
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "download-binaries", "tls-native"] }
+anyhow = "1"
+serde_json = "1"
+tiny_http = "0.12"
+
+[profile.release]
+lto = true
+codegen-units = 1

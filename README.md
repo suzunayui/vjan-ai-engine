@@ -13,6 +13,7 @@ Mortalを使った、Windows向けのCPU専用・四人打ち麻雀AIアプリ�
 - `models/`：モデル配布元、固定リビジョン、SHA-256、モデルカードとライセンス。
 - `release-source/`：配布版で使用したビルド・変換スクリプトの記録。署名情報とStore固有設定は一般化しています。新規ビルドには `tools/` を使ってください。
 - `docs/API.md`：APIとアプリの操作説明。
+- `engine-rs/`：PythonとPyTorchを使わないRust版の推論サービス（ONNX Runtime）。1.0.1.0配布版には含まれません。ビルドと検証は [engine-rs/README.md](engine-rs/README.md) を参照してください。
 
 ## ライセンス
 
@@ -73,6 +74,6 @@ build/runtime/python/python.exe tools/smoke_test.py build/runtime
 
 ローカルアカウント名、個人メール、APIトークン、接続設定、証明書、秘密鍵、プレイ履歴、ログ、実行環境は公開対象外です。
 上流の公開済みライセンス・著作権・貢献者表記は保持しています。
-モデルの取得先は公開配布元です。モデル本体、MSIX、PythonランタイムはGitに格納しません。
+モデルの取得先は公開配布元です。モデル本体（ONNXに書き出したものを含む）、MSIX、PythonランタイムはGitに格納しません。
 
 配布時には、このリポジトリの対応するタグ（`v1.0.1.0`）のURLをバイナリの入手場所とともに案内してください。
